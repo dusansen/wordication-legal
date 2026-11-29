@@ -99,9 +99,11 @@ bold-win.com, 1189, RESELLER, 71746737d0bab951
 # -------------------------
 # Meta Audience Network
 # -------------------------
-# Monetization Manager property ID (doubles as the app id; iOS and Android
-# share it). Format and RESELLER exactly as Meta specifies at
-# developers.facebook.com/docs/audience-network/optimization/best-practices/authorized-sellers-app-ads
+# Line given by Monetization Manager setup on 2026-11-30, using the business
+# ID. The property ID (1045606421794181) can be used in its place.
+facebook.com, 236619763942673, DIRECT, c3e20eee3f780d68
+# Earlier entry, added with the Meta app ID. Kept in case anything still
+# relies on it.
 facebook.com, 1131781342672662, RESELLER, c3e20eee3f780d68
 
 # -------------------------
